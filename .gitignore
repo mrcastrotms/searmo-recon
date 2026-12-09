@@ -2,3 +2,6 @@ evidence/raw/
 *.log
 __pycache__/
 .DS_Store
+node_modules/
+capture.json
+recon_out.json
