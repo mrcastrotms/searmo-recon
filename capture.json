@@ -1,0 +1,130 @@
+[
+  {
+    "phase": "req",
+    "method": "GET",
+    "url": "https://searmoapp.com/",
+    "status": null,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "req",
+    "method": "GET",
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap",
+    "status": null,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "res",
+    "method": "GET",
+    "url": "https://searmoapp.com/",
+    "status": 200,
+    "allow": null,
+    "body": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Se armó | Algo se está armando en Tegucigalpa</title>\n<meta name=\"description\" content=\"Los planes de Tegucigalpa en un solo lugar: música, stand-up, deportes, gastronomía, talleres y mucho más. Gratis para ti. Muy pronto.\">\n<meta name=\"theme-color\" content=\"#FFFFF8\">\n<link rel=\"canonical\" href=\"https://searmoapp.com/\">\n<meta name=\"robots\" content=\"index,follow\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Se armó | Algo se está armando\">\n<meta property=\"og:description\" content=\"Los planes de Tegucigalpa en un solo lugar. Muy pronto.\">\n<meta property=\"og:image\" content=\"https://searmoapp.com/og.png\">\n<meta property=\"og:url\" content=\"https://searmoapp.com/\">\n<meta property=\"og:locale\" content=\"es_HN\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:image\" content=\"https://searmoapp.com/o"
+  },
+  {
+    "phase": "req",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2",
+    "status": null,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "req",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFd2JQEk.woff2",
+    "status": null,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "req",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2",
+    "status": null,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "req",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2",
+    "status": null,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "res",
+    "method": "GET",
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap",
+    "status": 200,
+    "allow": null,
+    "body": "/* devanagari */\n@font-face {\n  font-family: 'Poppins';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2) format('woff2');\n  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;\n}\n/* latin-ext */\n@font-face {\n  font-family: 'Poppins';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n/* latin */\n@font-face {\n  font-family: 'Poppins';\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVr"
+  },
+  {
+    "phase": "res",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFd2JQEk.woff2",
+    "status": 200,
+    "allow": null,
+    "body": "wOF2\u0000\u0001\u0000\u0000\u0000\u0000\u001e�\u0000\f\u0000\u0000\u0000\u0000=�\u0000\u0000\u001e6\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u001e\u001c.\u0006`\u0000�T\n�\u0004�\u0014\u000b�6\u0000\u00016\u0002$\u0003�h\u0004 \u0005�Z\u0007�\u000b\u001bZ03\u00031�\u000106n\f��`\u000e�M{0_aS�6.4�Mah\\4N\u0003��ݹ��m�A��\r��_���:�<|<]V&�1B�Y\u001e��howOP��U�*�\u0012Cr���C�~\u0012\u001a���\u0001l�3��\u001b�\u0015��T\u0014�\u0010,@���*��.ҹ(��͕:\u0017i����E�υ��F\u0015\u000fY��)\u001e�\u0018D@O�)�ۤ�\u001b*?���9��$;p�4�b��+�ž[��_�3UsfX\u0001V��ɪR�BȻ\u0018\u0014`M1H���8��M��\bP���\u0007����'FK��:{W9��Ӕ!ֺ݀�\u001e;��v��(�dō����\u0001��\u0003Lr�v)we\u001cF$_�)a\n�k_'��o\u0005�y\u001f�\u001b�5Y�v���t\b��N�~��w�zы�%�!T@?�\u001e�\u0000�p�No�\u0006�\fV3\u0004�/@ň37�\\��y�@�W@���L7�Q\u0015��\n��T\u0000[ɼ8 pq�\u001e�T�\u0017i�XЀ)\r]\u000fCnGyVO\u0002�\t���I\f�\u0004\n\u0018ǀ^\u00130����Ls`�V_����D��|5�\u001e��D \u0011X\u0004\u001d�E��F\"m�\u000e�c�\u0000���\t��!�\u0011�b�\u000f�k?��7���\t�&��|YY^��tn������=K[�|�^x3�F\u000bz������\t�\u0003\f_\t��\u0001�\u0011\u0000�\u001b�\u0013�����d���P��~֝ZO&\u0015\u0011�)-���\u001c0�xb��\u000e�\u0010n�1I\b;��\u000e�1#�\u001f|��\u001ba�\u0001;��8�v���m�\b�ڑ��a�\n�'���� \b�8\nIXڋA��D�D��]��T\u0003�}|�\u0001��O\u001d&J���.D�ddSF�db�T\u0011���\n(\u0018h�d:U��k\u0000�\u001c�eZl�\u0018�\u000b\u0006\u0017m���ĺ\u001b���r\u0017��CJ\t��X!:\u000e�\u000f��\fY��.�h�[(�4|$��ֱ�]\u0015�\u0013\t63-�\u0019x�\tI��7�����\u0011��8�!���\u001b�e��V���Ň\\kPZcq\u0015?W�n��IJ\b\nf.�\\Q:9�\u0010����(���e�����Z�cX�����\u001d�4���7�7���j��\u0003\\~*i��ML�0�\u0017�\u0015�)MR+�\u0015�\u0016\u0013�\u000fg�pC�<��j�5\u001c\u000e=1�μ�g����\u0006ۻ�ЋO��D\u0016�4_pm�\u001c\u001b�(�\t���K#�/Y�ϛ�<��\b�\u001e��f��\u00165"
+  },
+  {
+    "phase": "res",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2",
+    "status": 200,
+    "allow": null,
+    "body": "wOF2\u0000\u0001\u0000\u0000\u0000\u0000\u001f8\u0000\f\u0000\u0000\u0000\u0000?@\u0000\u0000\u001e�\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u001e\u001c.\u0006`\u0000�T\n�t�*\u000b�6\u0000\u00016\u0002$\u0003�h\u0004 \u0005�T\u0007�\u000b\u001b�1�\u0011\u0015l\u001c  ��%�j3\\�_$�D��P�0B�:��\u0004���\u0018a}�o�^�\u0015>�TqV�B�>��;t�l�$�-��?��9��\u0011�\u0005�Y��\f71M3B����\u001a�h,5FM�\u0002\b�R�\nҖ��\u0005�\u0003�4\u0015T\u0014\u0014��Ԉ�'�;/1����絖R�|r%ɕ�k�$\u000e\u0006�\u00056N\u0016\u001dO�teݚ]C��� �09\u0018Ю~O�=3K�\u0014?\u0002F�e>������LݩO�-r�L���x��:}�k�9��. \f[�¬\u000e3ϝ�޳,��+�~YqH\u000e9(�����#�d��\u0014ak��O-�3;)��8���\b<l��?\u0015���Z(+�c\t\n��\u0019�����嬛�]�lM�\u0004\n�D���>K\u0001,&V,����.\u0000�<\u0001�\u0019N\u001c���Q\u0018uz��\b�\u001d�䤍�m\u001a���\u0017�+y\u0010`�����l�qaN�/\u0013�\u001c.��w��V��\u0001�&km�\u0000p\u0013@7�E�:�\u001c^��_�\u0007�:�ɒ�ũ�s\u001d`I\u001d^��^�J���:��h�&x\u0002\u001c\tO���G�\u0013\u0012B\u0013\"�ń\u0001��;�\u001d\u0019\u0006���r\u0019��f~>_�ߟ'��a����壵sk��N�\u001d_;��cmb\rs����\u001f\u00027/����\u0010�'v�\u0007��7:�X\u0001ȯ\r\u000bh�/΃\u0017wnX1\u0001�]���Ã�<�\u001b!6���VܯΪ\u001b�[?��H�\u001c#\u0005We�\u0000w�8L��\r>\u0015��Q�>�\u0010�rP���\f\u000f�[f�62D\u0004\u0015��<fX�\u0004d#�\u0000��\u0019\u0004&�8Gs�?yH�Yx�ˎΩ��ЍI_�\u0005��\r_o�0K������(e�Q\tW���\u0010=�\u0003�J�7\f\\k�n�8dº��u�s��e���sD��\u0013\u000e�\u0017_Ǒ&-ڼ��(�3ܣ�6�U��&<~8�΁ꏒ9\n����uV\b\u000e|h\u000b#m\\�d\u000f/a���\f�\u0011�-�K��`���<���wX��\u000eB\u0011`G,|b�{,\u0005�\u0001vR�D\u001b���8��{ͥ��e�V��-�N)�]u��\u0010�\u0006�\\�Q_\t��wR��d�\n�\u0006\n�*�;�eA\n�?�d��F�=�&&�:�\u0018���1=�?Ī�\u0006}o���\u0003�3X�4�\u001b)\fI}��\f�����\\��W\b�v7�����\u001a\u0014?|���z�`}��y�=\u0010(�JaH��f�\u000f�6�Ջ�"
+  },
+  {
+    "phase": "res",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2",
+    "status": 200,
+    "allow": null,
+    "body": "wOF2\u0000\u0001\u0000\u0000\u0000\u0000\u001e<\u0000\f\u0000\u0000\u0000\u0000?p\u0000\u0000\u001d�\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u001e\u001c.\u0006`\u0000�T\n�0�\u0004\u000b�6\u0000\u00016\u0002$\u0003�h\u0004 \u0005�H\u0007�\u000b\u001b82�\"�8\u0000 �\u0017\u0015Eɠ���:���آ�\b��\r�\u0010\fe�u�m(\u0018,�@���#�3+\u001b\u0005x�\u0004�[�#$�my�ߏ׳{_�\u0014\u0000\u000b\u000f\u00006\nU��J�Z֝\b�\u001a\u0015aJ�e�\u001d����ўk���\u0000\u0003\u0010)I�\u0012��`\u0000W�\u001c�ڹ��&����/r/���z��;\u0010�\u0013�e�z9Zk��f^*j�R\u0003\u0019O��\t*\rN䝺���������Ɓ{��U�*u��dɰ�\u000e{\u0013�a|ҍ�&�\u001d\u0011���\u0011\u0013�\n��u��7-���\u0019'�B�D�.3*C\u001d�W}�/��W^�^Ԣ�\u0007֡a\t,\u001f�\u000e\u0000VW�R�|�\u0003��\u0001����:�\u0006�:EQR\u0017\u001dCmP���\"R�z�}�ډSڀo�F����g(��2e\n�tE�\u0003�\"\u0001�\u0004�\u0013��\"\u0012S��\u0004�(��pj�v�\fk~\u0015\u0005���\u00007�<��\u0004�W�¶�[t��@\t�\u0001\u000em�L_9V�^�m9\u0000�c�\u001e�\r�\u0001��\u0002\u0006`�\baD��\u000f;��J�\u0003l\u0012��<��H��e\u001f\u001cHD�#�\u00109\b$���!&\u0016Q9�9I��R-��b͉\t�TD&���j��p�7�ͭ��f�}�ݐ�����ۦ��k\u001f�f\u0014��R���|e�\u0001��\u0003�_\u00020�\u0000�\u0017\u001c�h�]V�(��\u0000%��\u0014�=\u0012!|v<ӧ��ʾ9��h\u0018\nO����VO\u000b\u0005\u0017-&��$в�\u0001_m��k��/D:\u0013d⼃\u0011!w�\f=�1<��\"���\u0003�> ��R��\"��\u0018\u001b�4_��yHM�\fdG�T_��\u001a��\u0005l����7B������q�9JٷU��\u0018��\u0010=�\u0003Z*�Q1��\\\u001d�LXw�p?���΂��O<��|;�\u0000��s��-�8�\b(�n�#:e\u000b\u001eu\"ՙ{\u0017���~/3�!��}r�LE�[�ZK\u0018i-g�!�\b����g��\u000b@�,�(vv�6�5y���\u0016����\u0004\u001b������7\u0014\u0018�r�r\u001aY��\u001b�4.�\r�M��ʵ���\u0014��\u0005����H�ϗ���\r<��\u001cث<y7�֡�a�`�\u0007Q��\u000e�۬�gO⓻\\U��}6�\u001e�;'�[O\u000f��-�nlw�T(�\u0011�K�\u001ettr߭ybճ�{\u000fA�G!\u0018�'�nOR�y�=�22�n#8c]���̇@!�O�bd�G�Kn\u001a�\u001f\f�[Ԍ▷6M�+��"
+  },
+  {
+    "phase": "res",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2",
+    "status": 200,
+    "allow": null,
+    "body": "wOF2\u0000\u0001\u0000\u0000\u0000\u0000\u001e�\u0000\f\u0000\u0000\u0000\u0000>P\u0000\u0000\u001eU\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001b\u001e\u001c.\u0006`\u0000�T\n�\u0014�.\u000b�6\u0000\u00016\u0002$\u0003�h\u0004 \u0005�D\u0007�\u000b\u001b�0\u0015�U��\u0001�f�\r���L��\u0010�\u000fybB�\bp\f@!�\u0003��\u0015�xs��ʹ�\u000e\u0018?\u0002\u000b�<[尹����L�\u001fd��իN4\f�?B�Y����s��fR��\u001e:Ci�L\"��\u001a���\n�d���m�\u001fE{km\u0014�@�\u0016�\u0010QR\u0011�*\u000b\u0015��,�\u0019��Z����\\��x���j����K5\u0001\u0002\f\u0014�sH�\u00034�5{����d\u0007fV�9�T�õ�\u0001�v\u0005�Q�]\u000e8e�e��pB�� \u0017ikL\u0013��\u0012���v�\t\u0005�\n��nض7�*E�_��~G�\u0001�\u0018}7��֥Yc���?�[����d;�(��|(�\u0007JQR�I�M\tǎH��]t\n\bӵ3��a\u0003\u001e���^3���\u0005�n4���\u0011��?�����:漽9��3IDH� ����<\u0005�\u0016\u001c��\u0005\u0017%I�\u0003\u001b�9!�`/\u0014\u0006�\u001e��QI��A&Nt�|�e�u�-Ч�\u0004\\��F�$C�j\u0007�U^�Koঀ���\u001d6^���^�-�\u0007<\r�#�\b�'dQ\u0001�l��j\u001e�q�\u001eJz=�\u00016h�\u0016R$]�>�}.H/�/\u0012�\fBF!��^�C���\\���\u0001��#�K�\"=����_U3�[�90K�7�V�[�uy~����˳�C�\u0003˘��^\\{q\u0005X9��£̻���\rw\u0002[�\u0006�f �\u0002��v}p0��Y!� İb}�K8 ����=�z�g���s;�*�I��`�!\u0007�ƒ3�\t�&i�\u0006�s��\u0002Sx�W�%\fX�sg����\u0011T`�7f��\b8�-��]8\b�X�\u0012���i�a�ֺ<�l\u001e�85T�\n���,���10�uc���<Nz6�gR\u0016��u�<\u001a��\u0015�PI��X�tdJ�\u000eK\u001a2�\f�{�\r����_I\f[�\u0002��\u0011\u0014�MD\t/\u001d���\u001aT��E\t\n7�\u001d���\u0014ܑex|\u0005\u001e+�\u0003�)�;\u0012̕%\nQs�*�d�@�\u000f�/�\u0001��ח��L�x7/����\u0004ٺϴjs݄�>�o�\"6�X\n�z\u0018�\u001cK���\u0004��/�VRF\u000f\u001c\u001f|\b\u0015FZ��R�&�C�������\u0006�#߰�}�*6+\u001bZ�](��A\u000f�\\��FP:�XѶ�������1\u0017�,��Nx���?���P\u001eY�o�k>��\u0005�ls�j��S�wP�D��V�+��<��X"
+  },
+  {
+    "phase": "req",
+    "method": "POST",
+    "url": "https://searmoapp.com/",
+    "status": null,
+    "allow": null,
+    "body": "form-name=organizadores&bot-field=&nombre=sad&negocio=sad&puesto=dasd&whatsapp=77777777&correo=asd%40js.s&acepto=S%C3%AD"
+  },
+  {
+    "phase": "req",
+    "method": "POST",
+    "url": "https://sgkytyavlalhqfwaxbpl.supabase.co/rest/v1/organizer_leads",
+    "status": null,
+    "allow": null,
+    "body": "{\"full_name\":\"sad\",\"business\":\"sad\",\"role_title\":\"dasd\",\"whatsapp\":\"77777777\",\"email\":\"asd@js.s\",\"accepted_terms\":true,\"source\":\"teaser\"}"
+  },
+  {
+    "phase": "res",
+    "method": "POST",
+    "url": "https://searmoapp.com/",
+    "status": 404,
+    "allow": null,
+    "body": ""
+  },
+  {
+    "phase": "res",
+    "method": "POST",
+    "url": "https://sgkytyavlalhqfwaxbpl.supabase.co/rest/v1/organizer_leads",
+    "status": 201,
+    "allow": null,
+    "body": ""
+  }
+]
