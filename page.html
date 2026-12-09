@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Se armó | Algo se está armando en Tegucigalpa</title>
+<meta name="description" content="Los planes de Tegucigalpa en un solo lugar: música, stand-up, deportes, gastronomía, talleres y mucho más. Gratis para ti. Muy pronto.">
+<meta name="theme-color" content="#FFFFF8">
+<link rel="canonical" href="https://searmoapp.com/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Se armó | Algo se está armando">
+<meta property="og:description" content="Los planes de Tegucigalpa en un solo lugar. Muy pronto.">
+<meta property="og:image" content="https://searmoapp.com/og.png">
+<meta property="og:url" content="https://searmoapp.com/">
+<meta property="og:locale" content="es_HN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://searmoapp.com/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='190 130 650 560'%3E%3Crect x='190' y='130' width='650' height='560' rx='120' fill='%23FFFFF8'/%3E%3Cpath fill='%230E3829' d='M672 157H421.5A180.5 180.5 0 0 0 421.5 518H459A42 42 0 0 0 459 434H443A88 88 0 0 1 443 258H672Z'/%3E%3Cpath fill='%23FF5440' d='M455 305H606A178 178 0 0 1 606 661H359V561H581A83 83 0 0 0 581 395H455A45 45 0 0 1 455 305Z'/%3E%3Ccircle cx='671.5' cy='207.5' r='53' fill='%23AEE84F'/%3E%3Ccircle cx='359' cy='611.7' r='53' fill='%23AEE84F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0E3829;
+  --coral:#FF5440;
+  --lime:#AEE84F;
+  --cream:#FFFFF8;
+  --muted:#4B6659;
+  --line:rgba(14,56,41,.16);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{
+  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-weight:500;color:var(--green);background:var(--cream);
+  line-height:1.55;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+
+/* ---------- top bar ---------- */
+.bar{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+  padding:18px var(--pad);pointer-events:none}
+.bar>*{pointer-events:auto}
+.bar{transition:background .25s,opacity .25s,backdrop-filter .25s}
+.bar.solid{background:rgba(255,255,248,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.bar.hide{opacity:0;pointer-events:none}
+.hint{font-weight:600;font-size:15px;line-height:1.2;color:var(--muted);text-align:right;user-select:none}
+.brand{font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;
+  font:700 16px/1 'Poppins',sans-serif;text-decoration:none;border:0;cursor:pointer;
+  background:var(--green);color:var(--cream);transition:background .2s,color .2s,transform .2s}
+.pill:hover{background:var(--lime);color:var(--green);transform:translateY(-2px)}
+.pill.sm{min-height:42px;padding:0 20px;font-size:15px}
+
+/* ---------- hero (scroll-driven) ---------- */
+.hero{position:relative;height:100svh}
+.js .hero{height:260svh}
+.stage{position:relative;height:100svh;overflow:hidden;display:grid;align-items:center;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,3vw,48px);
+  padding:84px var(--pad) 56px;max-width:1360px;margin:0 auto}
+.js .stage{position:sticky;top:0}
+.copy{position:relative;z-index:2}
+h1{font-weight:800;font-size:clamp(46px,7.4vw,112px);line-height:.94;letter-spacing:-.045em}
+h1 .dot{color:var(--lime);-webkit-text-stroke:0}
+.lead{margin-top:clamp(18px,2.6vw,34px);font-size:clamp(17px,1.7vw,22px);max-width:30ch;color:var(--muted);min-height:3.2em}
+.lead span{display:block}
+.lead .after{display:none;color:var(--green);font-weight:700}
+.snapped .lead .before{display:none}
+.snapped .lead .after{display:block;animation:fadeIn .5s .25s both}
+.cue{display:flex;align-items:center;gap:14px;margin-top:clamp(18px,3vh,36px);font-size:15px;color:var(--muted);transition:opacity .3s}
+.cue i{display:block;width:2px;height:44px;background:var(--line);position:relative;overflow:hidden;border-radius:2px}
+.cue i::after{content:"";position:absolute;left:0;top:-50%;width:100%;height:50%;background:var(--coral);animation:drip 1.6s ease-in infinite}
+.snapped .cue,.js .cue.gone{opacity:0;pointer-events:none}
+.no-js .cue{display:none}
+.markwrap{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:0;height:100%}
+.mark{width:min(100%,620px);height:auto;flex:0 1 auto;min-height:0;overflow:visible;display:block}
+.piece{transform-box:fill-box;transform-origin:center;will-change:transform}
+.sparks line{stroke:var(--lime);stroke-width:22;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:0;opacity:1}
+.ring{fill:none;stroke:var(--lime);stroke-width:6;opacity:0;transform-box:fill-box;transform-origin:center}
+.js .sparks line{opacity:0;stroke-dashoffset:100}
+.js .snapped .sparks line{animation:draw .5s cubic-bezier(.2,.9,.3,1) both}
+.js .snapped .sparks line:nth-child(2){animation-delay:.06s}
+.js .snapped .sparks line:nth-child(3){animation-delay:.12s}
+.js .snapped .ring{animation:ring .8s ease-out both}
+.js .snapped .mark{animation:thunk .4s ease-out}
+.word{font-weight:800;font-size:clamp(30px,4.4vw,60px);letter-spacing:-.03em;line-height:1;margin-top:clamp(6px,1.6vw,24px);text-align:center}
+.js .word{opacity:0;transform:translateY(14px)}
+.js .snapped .word{animation:rise .6s .15s both cubic-bezier(.2,.9,.3,1)}
+@keyframes draw{0%{opacity:0;stroke-dashoffset:100}30%{opacity:1}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+@keyframes thunk{0%{transform:scale(1.035)}100%{transform:scale(1)}}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes drip{to{top:100%}}
+
+/* ---------- ticker ---------- */
+.tickwrap{overflow:hidden;padding:clamp(24px,4vw,52px) 0}
+.ticker{background:var(--green);color:var(--cream);transform:rotate(-1.4deg);margin:0 -4vw;overflow:hidden;padding:20px 0;position:relative;z-index:3}
+.track{display:flex;width:max-content;animation:slide 27s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.track ul{display:flex;list-style:none;flex:none}
+.track li{display:flex;align-items:center;font-weight:700;font-size:clamp(22px,3vw,34px);letter-spacing:-.02em;white-space:nowrap}
+.track li::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--lime);margin:0 clamp(22px,3vw,40px)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- statement ---------- */
+section.block{padding:clamp(72px,11vw,160px) 0}
+.statement h2{font-weight:800;font-size:clamp(34px,5.6vw,80px);line-height:1.02;letter-spacing:-.04em;max-width:17ch}
+.statement h2 em{font-style:normal;color:var(--coral)}
+.statement p{margin-top:clamp(24px,3vw,44px);font-size:clamp(18px,1.9vw,24px);max-width:36ch;color:var(--muted)}
+.statement p strong{color:var(--green);font-weight:700}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,64px)}
+.step{border-top:3px solid var(--green);padding-top:22px}
+.step:nth-child(2){border-color:var(--coral)}
+.step:nth-child(3){border-color:var(--lime)}
+.step h3{font-weight:800;font-size:clamp(30px,3.6vw,48px);letter-spacing:-.035em;line-height:1}
+.step p{margin-top:14px;color:var(--muted);max-width:26ch;font-size:18px}
+
+/* ---------- organizers ---------- */
+.org{background:var(--coral);border-radius:clamp(28px,4vw,56px);padding:clamp(36px,6vw,88px);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(24px,4vw,64px);align-items:end}
+.org h2{font-weight:800;font-size:clamp(32px,4.8vw,66px);line-height:1;letter-spacing:-.04em;max-width:13ch}
+.org p{font-size:clamp(17px,1.6vw,21px);font-weight:600;max-width:30ch}
+.org .pill{margin-top:26px;background:var(--lime);color:var(--green)}
+.org .pill:hover{background:var(--cream);color:var(--green)}
+
+/* ---------- waitlist ---------- */
+.join{background:var(--green);color:var(--cream);padding:clamp(72px,10vw,140px) 0;margin-top:clamp(64px,9vw,128px);position:relative;overflow:hidden}
+.join .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:start}
+.join h2{font-weight:800;font-size:clamp(40px,6vw,88px);line-height:.96;letter-spacing:-.045em}
+.join .sub{margin-top:22px;font-size:clamp(17px,1.7vw,21px);color:rgba(255,255,248,.78);max-width:28ch}
+form{display:grid;gap:18px}
+.field label,.legend{display:block;font-weight:600;font-size:15px;margin-bottom:8px;color:rgba(255,255,248,.9)}
+.field input{width:100%;height:58px;border-radius:16px;border:2px solid transparent;background:var(--cream);color:var(--green);font:500 17px 'Poppins',sans-serif;padding:0 20px}
+.field input::placeholder{color:#7b9186}
+.field input:focus{outline:none;border-color:var(--lime);box-shadow:0 0 0 4px rgba(174,232,79,.28)}
+.check{display:flex;gap:14px;align-items:flex-start;margin-top:4px}
+.check input{appearance:none;-webkit-appearance:none;flex:none;width:28px;height:28px;margin-top:1px;border:2px solid rgba(255,255,248,.5);border-radius:8px;background:transparent;cursor:pointer;display:grid;place-content:center;transition:all .15s}
+.check input::after{content:"";width:14px;height:8px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg) translate(1px,-1px) scale(0);transition:transform .15s}
+.check input:checked{background:var(--lime);border-color:var(--lime)}
+.check input:checked::after{transform:rotate(-45deg) translate(1px,-1px) scale(1)}
+.check input:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.check label{font-size:15px;line-height:1.45;color:rgba(255,255,248,.9);cursor:pointer}
+.submit{margin-top:6px;height:60px;border:0;border-radius:999px;background:var(--lime);color:var(--green);font:700 18px 'Poppins',sans-serif;cursor:pointer;transition:transform .2s,background .2s}
+.submit:hover{transform:translateY(-2px);background:#c3f272}
+.submit[disabled]{opacity:.6;cursor:progress;transform:none}
+.note{font-size:14px;color:rgba(255,255,248,.65)}
+.msg{display:none;font-weight:600;padding:16px 20px;border-radius:16px}
+.msg.show{display:block}
+.msg.err{background:rgba(255,84,64,.18);border:2px solid var(--coral)}
+.done{display:none;padding:clamp(26px,4vw,44px);border-radius:28px;background:rgba(174,232,79,.12);border:2px solid var(--lime)}
+.done.show{display:block;animation:rise .5s both}
+.done h3{font-size:clamp(28px,3.4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.done p{margin-top:12px;color:rgba(255,255,248,.82)}
+.hp{position:absolute;left:-9999px}
+
+footer{padding:40px 0 48px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+footer svg{width:40px;height:auto;display:block}
+.fl{display:flex;align-items:center;gap:14px;color:var(--green);font-weight:800;font-size:20px;letter-spacing:-.02em}
+
+
+/* ---------- recomendados + descarga de la app ---------- */
+.rec{padding:0 0 clamp(56px,8vw,112px)}
+.rec h2,.appbox h2{font-weight:800;font-size:clamp(32px,4.6vw,64px);line-height:1;letter-spacing:-.04em}
+.rec .sub{margin-top:14px;color:var(--muted);font-size:clamp(17px,1.6vw,21px);max-width:36ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(28px,4vw,48px)}
+/* Con más de 3 eventos la lista se vuelve carrusel: se desliza para los lados */
+.cards.carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;
+  padding-bottom:14px;scrollbar-width:thin;scrollbar-color:rgba(14,56,41,.28) transparent}
+.cards.carousel .ev{flex:0 0 clamp(262px,30%,352px);scroll-snap-align:start}
+.cards.carousel::-webkit-scrollbar{height:8px}
+.cards.carousel::-webkit-scrollbar-thumb{background:rgba(14,56,41,.28);border-radius:99px}
+.cards.carousel::-webkit-scrollbar-track{background:transparent}
+.rechead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.recnav{display:flex;gap:10px;flex:none}
+.recnav[hidden]{display:none}
+.recnav button{width:52px;height:52px;border-radius:50%;border:2px solid var(--line);background:#fff;color:var(--green);
+  cursor:pointer;display:grid;place-items:center;transition:background-color .15s,border-color .15s,opacity .15s}
+.recnav button:hover:not(:disabled){background:var(--lime);border-color:var(--lime)}
+.recnav button:disabled{opacity:.35;cursor:default}
+.recnav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:720px){.recnav{display:none}}
+.ev{background:#fff;border:2px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.ev img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--lime);display:block}
+.ev .b{padding:18px 20px 22px;display:grid;gap:6px}
+.ev .tag{font-size:13px;font-weight:700;color:var(--coral);letter-spacing:.02em;text-transform:uppercase}
+.ev h3{font-weight:800;font-size:22px;letter-spacing:-.025em;line-height:1.1}
+.ev .m{font-size:15px;color:var(--muted)}
+.ev .p{margin-top:4px;font-weight:800}
+.appbox{background:var(--lime);border-radius:clamp(28px,4vw,56px);padding:clamp(36px,6vw,88px);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.appbox p{margin-top:14px;font-size:clamp(17px,1.6vw,21px);font-weight:600;max-width:30ch}
+.stores{display:grid;gap:14px;justify-items:start}
+.store{display:inline-flex;flex-direction:column;justify-content:center;gap:2px;min-width:230px;padding:12px 26px;border-radius:18px;background:var(--green);color:var(--cream);text-decoration:none}
+.store small{font-size:13px;font-weight:600;opacity:.85}
+.store b{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.store[aria-disabled="true"]{opacity:.55;cursor:default;pointer-events:none}
+a.store:not([aria-disabled="true"]):hover{transform:translateY(-2px);background:#14513a}
+@media (max-width:860px){.appbox{grid-template-columns:1fr;text-align:center}.appbox p{margin-inline:auto}.stores{justify-items:center}}
+
+/* ---------- responsive ---------- */
+@media (max-width:860px){
+  .stage{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-items:start;padding-top:80px;padding-bottom:28px;gap:0}
+  .copy{text-align:left}
+  h1{font-size:clamp(44px,13vw,72px)}
+  .lead{min-height:0;margin-top:14px;max-width:34ch}
+  .cue{display:none}
+  .markwrap{align-self:stretch}
+  .mark{width:min(88%,420px)}
+  .steps{grid-template-columns:1fr;gap:34px}
+  .step p{max-width:none}
+  .org{grid-template-columns:1fr;align-items:start;justify-items:center;text-align:center;gap:22px}
+  .org h2,.org p{max-width:none}
+  .org .pill{white-space:nowrap}
+  .join .wrap{grid-template-columns:1fr}
+  .ticker{margin-inline:-8vw}
+}
+@media (max-width:480px){
+  .org{padding:32px 24px}
+  .org .pill{padding:0 20px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .track{animation:none}
+  .cue i::after{animation:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="brand" href="#top" aria-label="Se armó, inicio">Se armó</a>
+  <span class="hint">Scrollea hasta abajo <span aria-hidden="true">👀</span></span>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero" id="hero">
+  <div class="stage" id="stage">
+    <div class="copy">
+      <h1>Algo se está armando<span class="dot">.</span></h1>
+      <p class="lead" aria-live="polite">
+        <span class="before">Los planes de Tegucigalpa, en un solo lugar.</span>
+        <span class="after">Ya llegó. Descárgala gratis en App Store y Google Play.</span>
+      </p>
+      <div class="cue" id="cue"><i></i><span>Desliza y míralo encajar</span></div>
+    </div>
+
+    <div class="markwrap">
+      <svg class="mark" id="mark" viewBox="195 55 640 670" role="img" aria-label="Logo de Se armó: una S formada por dos piezas, una verde y una coral, que encajan">
+        <g class="piece" id="pg">
+          <path fill="#0E3829" d="M672 157H421.5A180.5 180.5 0 0 0 421.5 518H459A42 42 0 0 0 459 434H443A88 88 0 0 1 443 258H672Z"/>
+          <circle cx="671.5" cy="207.5" r="53" fill="#AEE84F"/>
+        </g>
+        <g class="piece" id="pc">
+          <path fill="#FF5440" d="M455 305H606A178 178 0 0 1 606 661H359V561H581A83 83 0 0 0 581 395H455A45 45 0 0 1 455 305Z"/>
+          <circle cx="359" cy="611.7" r="53" fill="#AEE84F"/>
+        </g>
+        <circle class="ring" cx="671.5" cy="207.5" r="53"/>
+        <circle class="ring" cx="359" cy="611.7" r="53"/>
+        <g class="sparks">
+          <line pathLength="100" x1="747.6" y1="81" x2="719.3" y2="133.5"/>
+          <line pathLength="100" x1="803.3" y1="130.2" x2="748.5" y2="161.5"/>
+          <line pathLength="100" x1="760.6" y1="198.6" x2="803.4" y2="208.3"/>
+        </g>
+        <g class="sparks">
+          <line pathLength="100" x1="247.4" y1="549.1" x2="282.2" y2="572.5"/>
+          <line pathLength="100" x1="275.4" y1="616.7" x2="219.7" y2="631.5"/>
+          <line pathLength="100" x1="290.6" y1="656.8" x2="255.5" y2="698.1"/>
+        </g>
+      </svg>
+      <div class="word" aria-hidden="true">Se armó</div>
+    </div>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="tickwrap" aria-hidden="true"><div class="ticker">
+  <div class="track">
+    <ul><li>Música en vivo</li><li>Stand-up</li><li>Karaoke</li><li>Tributos</li><li>Bares</li><li>Gastronomía</li><li>Running</li><li>Pilates y yoga</li><li>Deportes</li><li>Talleres</li><li>Planes en familia</li><li>Arte y cultura</li></ul>
+    <ul><li>Música en vivo</li><li>Stand-up</li><li>Karaoke</li><li>Tributos</li><li>Bares</li><li>Gastronomía</li><li>Running</li><li>Pilates y yoga</li><li>Deportes</li><li>Talleres</li><li>Planes en familia</li><li>Arte y cultura</li></ul>
+  </div>
+</div></div>
+
+<!-- STATEMENT -->
+<section class="block statement">
+  <div class="wrap">
+    <h2>Un día cualquiera por la tarde. Nadie sabe qué hacer. <em>«Lo que sea»,</em> dicen todos.</h2>
+    <p>Se armó junta los planes de Tegucigalpa en un solo lugar. Abres la app, escoges y se lo mandas a tus amigos. <strong>TOTALMENTE GRATIS para el usuario.</strong></p>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="block" style="padding-top:0">
+  <div class="wrap steps">
+    <div class="step"><h3>Abre</h3><p>Mira qué pasa hoy y este fin de semana en la ciudad.</p></div>
+    <div class="step"><h3>Escoge</h3><p>Filtra por fecha y por tipo de plan, de un taller de cerámica a una carrera de 5K.</p></div>
+    <div class="step"><h3>Comparte</h3><p>Mándaselo a tus amigos y que se arme.</p></div>
+  </div>
+</section>
+
+<!-- RECOMENDADOS (se llena solo con los eventos que marques como destacados en Revisión → Destacados) -->
+<section class="rec" id="recomendados" hidden>
+  <div class="wrap">
+    <div class="rechead">
+      <div>
+        <h2>Recomendados por Se armó</h2>
+        <p class="sub">Una probadita de lo que viene en Tegucigalpa. En la app están todos.</p>
+      </div>
+      <div class="recnav" id="recnav" hidden>
+        <button type="button" id="recprev" aria-label="Ver los anteriores"><svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></svg></button>
+        <button type="button" id="recnext" aria-label="Ver los siguientes"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="cards" id="recs"></div>
+  </div>
+</section>
+
+<!-- DESCARGA LA APP -->
+<section class="app" id="app" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="appbox">
+      <div>
+        <h2>Llévate Se armó en el bolsillo.</h2>
+        <p id="appcopy">Descárgala gratis y encuentra tu próximo plan.</p>
+      </div>
+      <div class="stores">
+        <a class="store" id="store-ios" aria-disabled="true"><small>Próximamente en</small><b>App Store</b></a>
+        <a class="store" id="store-and" aria-disabled="true"><small>Próximamente en</small><b>Google Play</b></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORGANIZERS -->
+<section style="padding:clamp(40px,6vw,80px) 0 0">
+  <div class="wrap">
+    <div class="org">
+      <h2>¿Organizas eventos en Tegucigalpa?</h2>
+      <div>
+        <p>Pon tu evento frente a gente que ya busca plan. Estamos armando la lista de organizadores fundadores.</p>
+        <a class="pill" href="#lista">Quiero compartir mi evento</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WAITLIST -->
+<section class="join" id="lista">
+  <div class="wrap">
+    <div>
+      <h2>Sé de los primeros.</h2>
+      <p class="sub">Déjanos tus datos y te escribimos para contarte cómo publicar tus eventos en Se armó.</p>
+    </div>
+
+    <div>
+      <form id="form" name="organizadores" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="organizadores">
+        <p class="hp"><label>No llenar: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+        <div class="field">
+          <label for="nombre">Nombre y apellido</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre completo" required>
+        </div>
+        <div class="field">
+          <label for="negocio">Nombre del negocio</label>
+          <input id="negocio" name="negocio" type="text" autocomplete="organization" placeholder="Bar, restaurante, productora…" required>
+        </div>
+        <div class="field">
+          <label for="puesto">Tu puesto</label>
+          <input id="puesto" name="puesto" type="text" autocomplete="organization-title" placeholder="Dueño, gerente, organizador…" required>
+        </div>
+        <div class="field">
+          <label for="whatsapp">Tu WhatsApp</label>
+          <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="+504 9999-9999" minlength="8" required>
+        </div>
+        <div class="field">
+          <label for="correo">Tu correo</label>
+          <input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@correo.com" required>
+        </div>
+        <div class="check">
+          <input type="checkbox" id="acepto" name="acepto" value="Sí" required>
+          <label for="acepto">Acepto que Se armó me contacte por WhatsApp o correo sobre la publicación de mis eventos.</label>
+        </div>
+        <div class="msg err" id="err" role="alert">No se pudo enviar. Revisa tu conexión e inténtalo otra vez.</div>
+        <button class="submit" type="submit" id="send">Enviar mis datos</button>
+        <p class="note">Usamos estos datos solo para contactarte sobre Se armó.</p>
+      </form>
+
+      <div class="done" id="done" role="status" tabindex="-1">
+        <h3>Listo, recibimos tus datos.</h3>
+        <p>Te escribimos pronto por WhatsApp o correo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fl">
+      <svg viewBox="195 130 640 560" aria-hidden="true">
+        <path fill="#0E3829" d="M672 157H421.5A180.5 180.5 0 0 0 421.5 518H459A42 42 0 0 0 459 434H443A88 88 0 0 1 443 258H672Z"/>
+        <path fill="#FF5440" d="M455 305H606A178 178 0 0 1 606 661H359V561H581A83 83 0 0 0 581 395H455A45 45 0 0 1 455 305Z"/>
+        <circle cx="671.5" cy="207.5" r="53" fill="#AEE84F"/><circle cx="359" cy="611.7" r="53" fill="#AEE84F"/>
+      </svg>
+      Se armó
+    </div>
+    <span>Tegucigalpa, Honduras</span>
+    <span>© 2026 Se armó</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hero=document.getElementById('hero'),stage=document.getElementById('stage'),
+      pg=document.getElementById('pg'),pc=document.getElementById('pc'),cue=document.getElementById('cue');
+  var snapped=false;
+
+  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  function clamp(v,a,b){return Math.min(b,Math.max(a,v))}
+
+  function setSnap(on){
+    if(on===snapped)return; snapped=on;
+    stage.classList.toggle('snapped',on);
+  }
+
+  function update(){
+    if(reduce){pg.style.transform=pc.style.transform='none';setSnap(true);return}
+    var total=hero.offsetHeight-window.innerHeight;
+    var p=total>0?clamp(window.scrollY/total,0,1):1;
+    var t=ease(clamp(p/.78,0,1));
+    var k=1-t;
+    var narrow=window.matchMedia('(max-width:860px)').matches;
+    var gx=narrow?-300:-50, gy=narrow?-24:-230, rot=narrow?-12:-12;
+    pg.style.transform='translate('+(gx*k)+'px,'+(gy*k)+'px) rotate('+(rot*k)+'deg)';
+    pc.style.transform='translate('+(-gx*k)+'px,'+(-gy*k)+'px) rotate('+(-rot*k)+'deg)';
+    setSnap(p>=.82);
+    cue.classList.toggle('gone',window.scrollY>40);
+  }
+
+  var ticking=false;
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;update()})}}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  update();
+
+  /* top bar: solid after the hero starts, hidden over the dark form section */
+  var bar=document.getElementById('bar'),lista=document.getElementById('lista');
+  function barState(){
+    bar.classList.toggle('solid',window.scrollY>24);
+    var r=lista.getBoundingClientRect();
+    bar.classList.toggle('hide',r.top<60&&r.bottom>60);
+  }
+  window.addEventListener('scroll',barState,{passive:true});barState();
+
+  /* Organizer form: Netlify Forms via fetch */
+  var SB_URL='https://sgkytyavlalhqfwaxbpl.supabase.co', /* URL pública del proyecto Supabase */
+      SB_KEY='sb_publishable_ZzeSHJ6bNwdpMSp50_Y-8A_5f3I6HL5'; /* clave pública (segura de exponer) */
+  var form=document.getElementById('form'),err=document.getElementById('err'),
+      send=document.getElementById('send'),done=document.getElementById('done');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    err.classList.remove('show');
+    send.disabled=true;send.textContent='Enviando…';
+    var fd=new FormData(form);
+    if(fd.get('bot-field')){return;} /* bot: no enviar */
+    var body=new URLSearchParams(fd).toString();
+    /* Copia 1: Netlify Forms (respaldo). Copia 2: base de datos de Se armó (Supabase). */
+    var viaNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
+      .then(function(r){if(!r.ok)throw new Error('netlify '+r.status);});
+    var viaDb=(SB_URL&&SB_KEY)?fetch(SB_URL+'/rest/v1/organizer_leads',{
+        method:'POST',
+        headers:{'Content-Type':'application/json','apikey':SB_KEY,'Prefer':'return=minimal'},
+        body:JSON.stringify({
+          full_name:(fd.get('nombre')||'').trim(),
+          business:(fd.get('negocio')||'').trim(),
+          role_title:(fd.get('puesto')||'').trim(),
+          whatsapp:(fd.get('whatsapp')||'').trim(),
+          email:(fd.get('correo')||'').trim(),
+          accepted_terms:!!fd.get('acepto'),
+          source:'teaser'
+        })
+      }).then(function(r){if(!r.ok)throw new Error('db '+r.status);})
+      :Promise.reject(new Error('db off'));
+    /* Éxito si al menos una de las dos copias se guardó */
+    var settle=function(p){return p.then(function(){return true;},function(){return false;});};
+    Promise.all([settle(viaNetlify),settle(viaDb)])
+      .then(function(ok){
+        if(!ok[0]&&!ok[1])throw new Error('ambas fallaron');
+        form.style.display='none';done.classList.add('show');done.focus();
+      })
+      .catch(function(){
+        err.classList.add('show');send.disabled=false;send.textContent='Enviar mis datos';
+      });
+  });
+})();
+</script>
+<script>
+/* Recomendados + enlaces a las tiendas */
+(function(){
+  /* Cuando la app esté publicada, pega aquí los enlaces reales (y deja '' mientras tanto) */
+  var STORE_IOS='https://apps.apple.com/hn/app/se-arm%C3%B3/id6830343744', STORE_ANDROID='https://play.google.com/store/apps/details?id=com.searmoapp.app';
+  function setStore(id,url,label){
+    var a=document.getElementById(id); if(!a||!url) return;
+    if(!/^https:\/\//.test(url)) return;
+    a.href=url; a.rel='noopener'; a.removeAttribute('aria-disabled'); a.querySelector('small').textContent=label;
+  }
+  setStore('store-ios',STORE_IOS,'Descárgala en el'); setStore('store-and',STORE_ANDROID,'Disponible en');
+  if(STORE_IOS||STORE_ANDROID){var c=document.getElementById('appcopy'); if(c) c.textContent=STORE_ANDROID?'Descárgala gratis y encuentra tu próximo plan.':'Ya disponible en App Store. Pronto en Google Play. Gratis para ti.';}
+
+  /* Destacados en la web: apagados por ahora (solo salen en la app). Para volver a mostrarlos, cambia a true. */
+  var MOSTRAR_DESTACADOS=false;
+  if(!MOSTRAR_DESTACADOS) return;
+
+  var SB='https://sgkytyavlalhqfwaxbpl.supabase.co', KEY='sb_publishable_ZzeSHJ6bNwdpMSp50_Y-8A_5f3I6HL5';
+  var CAT={'arte-cultura':'Arte y Cultura','musica':'Música','bares':'Bares y Nightclubs','deportes':'Deportes y Bienestar','gastronomia':'Gastronomía','comunidad':'Comunidad'};
+  var url=SB+'/rest/v1/events?select=id,title,image_url,starts_at,price_label,categories,location,organizers(name)'
+    +'&status=eq.approved&featured=eq.true&is_demo=eq.false&ends_at=gt.'+encodeURIComponent(new Date().toISOString())
+    +'&order=starts_at.asc&limit=6';
+  fetch(url,{headers:{apikey:KEY}}).then(function(r){return r.ok?r.json():[]}).then(function(rows){
+    if(!Array.isArray(rows)||!rows.length) return;
+    var box=document.getElementById('recs'), fmt=new Intl.DateTimeFormat('es-HN',{timeZone:'America/Tegucigalpa',weekday:'short',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'});
+    rows.forEach(function(e){
+      var card=document.createElement('article'); card.className='ev';
+      if(e.image_url&&/^https:\/\//.test(e.image_url)){var im=document.createElement('img'); im.src=e.image_url; im.alt=''; im.loading='lazy'; im.decoding='async'; card.appendChild(im);}
+      var b=document.createElement('div'); b.className='b';
+      var t=document.createElement('div'); t.className='tag'; t.textContent=(e.categories&&e.categories[0]&&CAT[e.categories[0]])||'Plan'; b.appendChild(t);
+      var h=document.createElement('h3'); h.textContent=e.title; b.appendChild(h);
+      var m=document.createElement('div'); m.className='m'; m.textContent=fmt.format(new Date(e.starts_at))+(e.organizers&&e.organizers.name?' · '+e.organizers.name:''); b.appendChild(m);
+      var p=document.createElement('div'); p.className='p'; p.textContent=e.price_label||''; b.appendChild(p);
+      card.appendChild(b); box.appendChild(card);
+    });
+    document.getElementById('recomendados').hidden=false;
+    if(rows.length>3) carrusel(box);
+  }).catch(function(){});
+
+  // Carrusel: con más de 3 eventos se desliza para los lados, con flechas en pantalla grande
+  function carrusel(box){
+    box.classList.add('carousel');
+    var nav=document.getElementById('recnav'), prev=document.getElementById('recprev'), next=document.getElementById('recnext');
+    if(!nav) return;
+    nav.hidden=false;
+    var paso=function(){ var c=box.firstElementChild; return c?c.getBoundingClientRect().width+22:300; };
+    var estado=function(){
+      var fin=box.scrollWidth-box.clientWidth;
+      prev.disabled=box.scrollLeft<=2; next.disabled=box.scrollLeft>=fin-2;
+    };
+    prev.addEventListener('click',function(){ box.scrollBy({left:-paso(),behavior:'smooth'}); });
+    next.addEventListener('click',function(){ box.scrollBy({left:paso(),behavior:'smooth'}); });
+    box.addEventListener('scroll',estado,{passive:true});
+    window.addEventListener('resize',estado);
+    estado();
+  }
+})();
+</script>
+</body>
+</html>
