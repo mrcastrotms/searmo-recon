@@ -1,0 +1,45 @@
+{
+  "projectBase": "https://sgkytyavlalhqfwaxbpl.supabase.co",
+  "capturedAt": "2026-12-09T04:35:09.315Z",
+  "auth": {
+    "status": 200,
+    "settings": {
+      "external": {
+        "anonymous_users": false,
+        "apple": true,
+        "azure": false,
+        "bitbucket": false,
+        "discord": false,
+        "facebook": false,
+        "snapchat": false,
+        "figma": false,
+        "fly": false,
+        "github": false,
+        "gitlab": false,
+        "google": true,
+        "keycloak": false,
+        "kakao": false,
+        "linkedin": false,
+        "linkedin_oidc": false,
+        "notion": false,
+        "spotify": false,
+        "slack": false,
+        "slack_oidc": false,
+        "workos": false,
+        "twitch": false,
+        "twitter": false,
+        "email": true,
+        "phone": false,
+        "zoom": false
+      },
+      "disable_signup": false,
+      "mailer_autoconfirm": false,
+      "phone_autoconfirm": false,
+      "sms_provider": "twilio",
+      "saml_enabled": false,
+      "saml_private_key_next_configured": true,
+      "passkeys_enabled": false
+    }
+  },
+  "tables": []
+}

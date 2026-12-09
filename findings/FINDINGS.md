@@ -17,3 +17,14 @@
 2. **HTTP & TLS check (`curl` / `openssl`):** Request `https://ornate-axolotl-b11005.netlify.app/` and inspect its TLS certificate; active binding is confirmed by `HTTP/2 200`, `server: Netlify`, `x-nf-request-id`, and a valid `CN=*.netlify.app` certificate (whereas an unbound/deleted site returns `404` Netlify Not Found).
 3. **Claimability threshold:** `ornate-axolotl-b11005.netlify.app` becomes claimable by a third party only after the current project renames away from or deletes that `.netlify.app` subdomain and Netlify releases the name for registration; any `CNAME` pointing to a released/claimed `.netlify.app` host would route traffic to the new owner's site.
 4. **Signals proving apex is not served by the same site:** (a) Different `etag` (`"eab6fa450aa963a87149d4a510d81d9d-ssl"` vs. `"5e25622ced9ea7ee3261c3b2bdfa6f2c-ssl"`) and `content-length` (`23517` vs. `32334` bytes) between `https://ornate-axolotl-b11005.netlify.app/` and `https://searmoapp.com/`, and (b) separate DNS/routing configuration between `www` and the apex host.
+
+## Unverified Claims (Pending Direct Proof)
+
+| id | category | status | claim | missing_proof |
+| --- | --- | --- | --- | --- |
+| U-01 | RLS / DB | Unverified | Anonymous `INSERT` on `public.organizer_leads` lacks `WITH CHECK` constraints. | Postgres `pg_policies` definition is not inspected from HTTP `201` alone. |
+| U-02 | DNS / Routing | Unverified | `www.searmoapp.com` routes through a separate deployment or active `CNAME` to `ornate-axolotl-b11005.netlify.app`. | `dig +short CNAME www.searmoapp.com` returned empty in captured output. |
+| U-03 | Frontend / QR | Unverified | `Permissions-Policy` blocks camera access while the live app offers browser QR scanning. | Header value and active QR camera code path are not shown in captured artifacts. |
+| U-04 | Mail / DNS | Unverified | DMARC is `p=none` without `rua` and `CAA` is absent on `searmoapp.com`. | Raw `dig` output for `_dmarc.searmoapp.com` and `CAA searmoapp.com` is not in the repo. |
+| U-05 | Rate limiting | Unverified | Public routes lack rate limiting across all endpoints. | Only `120` `/u/?n=` requests and `organizer_leads` runs were tested, not full route matrix or sustained bursts. |
+| U-06 | Performance | Unverified | Zero edge, origin, or uplink bottleneck exists under load. | `max=886.73ms` exceeded the `800ms` knee cited alongside `p(95)` and `p(99)`. |
